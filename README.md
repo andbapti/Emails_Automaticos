@@ -119,8 +119,8 @@ Aquí se ve y edita la lista de correos. Equivale a `mails.txt`.
   entre envíos. Ejemplo:
   ```
   Consulta de prácticas en empresa
-  Solicitud de información sobre prácticas ASIR
-  Candidatura para prácticas en administración de sistemas y ciberseguridad
+  Solicitud de información sobre prácticas
+  Candidatura para prácticas en administración de sistemas
   ```
 - **Cuerpos**: puedes tener varias versiones del texto del correo.
   - A la izquierda ves la lista (`Cuerpo 1`, `Cuerpo 2`…).
