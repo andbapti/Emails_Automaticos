@@ -1,0 +1,25 @@
+# Datos personales y generados al ejecutar (NO subir a GitHub)
+cv.pdf
+envios_log.txt
+sesion.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+build/
+dist/
+*.spec
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Entorno y secretos
+.env

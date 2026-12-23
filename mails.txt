@@ -1,0 +1,5 @@
+# Lista de destinatarios (un correo por línea)
+# Las líneas que empiezan por # se ignoran
+rrhh@empresa1.com
+info@empresa2.es
+contacto@empresa3.com
